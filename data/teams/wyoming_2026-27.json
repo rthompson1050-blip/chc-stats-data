@@ -3,7 +3,7 @@
   "name": "Wyoming",
   "color": "#492F24",
   "logo": "/images/logos/wyoming.png",
-  "updated": "2026-11-30T00:51-07:00",
+  "updated": "2026-12-01T00:46-07:00",
   "games_played": 8,
   "players": [
     {
@@ -365,7 +365,7 @@
     },
     {
       "name": "Christopher Pohl",
-      "pos": "F",
+      "pos": "",
       "headshot": "",
       "gp": 1,
       "min": 1.4,
