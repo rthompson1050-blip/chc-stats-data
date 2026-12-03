@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T04:24-07:00",
+  "updated": "2026-12-03T00:50-07:00",
   "conference_play_start": "2027-01-02",
   "teams": [
     {
@@ -26,15 +26,15 @@
       "logo": "/images/logos/grand-canyon.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 6,
-      "l": 0,
+      "w": 7,
+      "l": 1,
       "home_w": 5,
       "home_l": 0,
       "away_w": 0,
-      "away_l": 0,
-      "neutral_w": 1,
+      "away_l": 1,
+      "neutral_w": 2,
       "neutral_l": 0,
-      "streak": "W6"
+      "streak": "L1"
     },
     {
       "slug": "hawaii",
@@ -60,15 +60,15 @@
       "logo": "/images/logos/nevada.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 6,
+      "w": 7,
       "l": 2,
-      "home_w": 3,
+      "home_w": 4,
       "home_l": 1,
       "away_w": 0,
       "away_l": 1,
       "neutral_w": 3,
       "neutral_l": 0,
-      "streak": "W4"
+      "streak": "W5"
     },
     {
       "slug": "new-mexico",
@@ -128,15 +128,15 @@
       "logo": "/images/logos/unlv.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 5,
+      "w": 6,
       "l": 3,
       "home_w": 5,
       "home_l": 0,
-      "away_w": 0,
+      "away_w": 1,
       "away_l": 0,
       "neutral_w": 0,
       "neutral_l": 3,
-      "streak": "W2"
+      "streak": "W3"
     },
     {
       "slug": "utep",
