@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:55-07:00",
+  "updated": "2026-12-05T00:47-07:00",
   "conference_play_start": "2027-01-02",
   "teams": [
     {
@@ -43,15 +43,15 @@
       "logo": "/images/logos/hawaii.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 3,
+      "w": 4,
       "l": 3,
       "home_w": 3,
       "home_l": 1,
-      "away_w": 0,
+      "away_w": 1,
       "away_l": 1,
       "neutral_w": 0,
       "neutral_l": 1,
-      "streak": "L1"
+      "streak": "W1"
     },
     {
       "slug": "nevada",
