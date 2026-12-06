@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:47-07:00",
+  "updated": "2026-12-06T00:47-07:00",
   "conference_play_start": "2027-01-02",
   "teams": [
     {
@@ -26,15 +26,15 @@
       "logo": "/images/logos/grand-canyon.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 7,
+      "w": 8,
       "l": 1,
-      "home_w": 5,
+      "home_w": 6,
       "home_l": 0,
       "away_w": 0,
       "away_l": 1,
       "neutral_w": 2,
       "neutral_l": 0,
-      "streak": "L1"
+      "streak": "W1"
     },
     {
       "slug": "hawaii",
@@ -77,15 +77,15 @@
       "logo": "/images/logos/new-mexico.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 5,
+      "w": 6,
       "l": 2,
-      "home_w": 5,
+      "home_w": 6,
       "home_l": 0,
       "away_w": 0,
       "away_l": 2,
       "neutral_w": 0,
       "neutral_l": 0,
-      "streak": "W2"
+      "streak": "W3"
     },
     {
       "slug": "san-jose-state",
@@ -95,14 +95,14 @@
       "conf_w": 0,
       "conf_l": 0,
       "w": 5,
-      "l": 3,
+      "l": 4,
       "home_w": 3,
-      "home_l": 1,
+      "home_l": 2,
       "away_w": 1,
       "away_l": 1,
       "neutral_w": 1,
       "neutral_l": 1,
-      "streak": "W2"
+      "streak": "L1"
     },
     {
       "slug": "uc-davis",
@@ -129,14 +129,14 @@
       "conf_w": 0,
       "conf_l": 0,
       "w": 6,
-      "l": 3,
+      "l": 4,
       "home_w": 5,
       "home_l": 0,
       "away_w": 1,
-      "away_l": 0,
+      "away_l": 1,
       "neutral_w": 0,
       "neutral_l": 3,
-      "streak": "W3"
+      "streak": "L1"
     },
     {
       "slug": "utep",
@@ -146,14 +146,14 @@
       "conf_w": 0,
       "conf_l": 0,
       "w": 6,
-      "l": 2,
+      "l": 3,
       "home_w": 3,
-      "home_l": 0,
+      "home_l": 1,
       "away_w": 1,
       "away_l": 1,
       "neutral_w": 2,
       "neutral_l": 1,
-      "streak": "L1"
+      "streak": "L2"
     },
     {
       "slug": "wyoming",
@@ -162,15 +162,15 @@
       "logo": "/images/logos/wyoming.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 7,
+      "w": 8,
       "l": 2,
-      "home_w": 5,
+      "home_w": 6,
       "home_l": 0,
       "away_w": 1,
       "away_l": 1,
       "neutral_w": 1,
       "neutral_l": 1,
-      "streak": "W2"
+      "streak": "W3"
     }
   ]
 }
