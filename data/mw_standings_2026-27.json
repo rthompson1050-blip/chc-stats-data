@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:50-07:00",
+  "updated": "2026-12-12T00:49-07:00",
   "conference_play_start": "2027-01-02",
   "teams": [
     {
@@ -26,15 +26,15 @@
       "logo": "/images/logos/grand-canyon.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 9,
+      "w": 10,
       "l": 1,
       "home_w": 7,
       "home_l": 0,
-      "away_w": 0,
+      "away_w": 1,
       "away_l": 1,
       "neutral_w": 2,
       "neutral_l": 0,
-      "streak": "W2"
+      "streak": "W3"
     },
     {
       "slug": "hawaii",
@@ -163,14 +163,14 @@
       "conf_w": 0,
       "conf_l": 0,
       "w": 8,
-      "l": 2,
+      "l": 3,
       "home_w": 6,
       "home_l": 0,
       "away_w": 1,
-      "away_l": 1,
+      "away_l": 2,
       "neutral_w": 1,
       "neutral_l": 1,
-      "streak": "W3"
+      "streak": "L1"
     }
   ]
 }
