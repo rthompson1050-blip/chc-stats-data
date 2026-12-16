@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:56-07:00",
+  "updated": "2026-12-16T01:06-07:00",
   "conference_play_start": "2027-01-02",
   "teams": [
     {
@@ -43,15 +43,15 @@
       "logo": "/images/logos/hawaii.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 4,
+      "w": 5,
       "l": 3,
-      "home_w": 3,
+      "home_w": 4,
       "home_l": 1,
       "away_w": 1,
       "away_l": 1,
       "neutral_w": 0,
       "neutral_l": 1,
-      "streak": "W1"
+      "streak": "W2"
     },
     {
       "slug": "nevada",
@@ -77,15 +77,15 @@
       "logo": "/images/logos/new-mexico.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 7,
+      "w": 8,
       "l": 2,
-      "home_w": 7,
+      "home_w": 8,
       "home_l": 0,
       "away_w": 0,
       "away_l": 2,
       "neutral_w": 0,
       "neutral_l": 0,
-      "streak": "W4"
+      "streak": "W5"
     },
     {
       "slug": "san-jose-state",
