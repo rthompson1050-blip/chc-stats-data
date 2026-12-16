@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:55-07:00",
+  "updated": "2026-12-16T00:56-07:00",
   "conference_play_start": "2027-01-02",
   "teams": [
     {
@@ -111,15 +111,15 @@
       "logo": "/images/logos/uc-davis.png",
       "conf_w": 0,
       "conf_l": 0,
-      "w": 6,
+      "w": 7,
       "l": 4,
-      "home_w": 2,
+      "home_w": 3,
       "home_l": 3,
       "away_w": 2,
       "away_l": 0,
       "neutral_w": 2,
       "neutral_l": 1,
-      "streak": "W1"
+      "streak": "W2"
     },
     {
       "slug": "unlv",
