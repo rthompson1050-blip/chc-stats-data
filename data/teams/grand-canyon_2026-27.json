@@ -3,7 +3,7 @@
   "name": "Grand Canyon",
   "color": "#522398",
   "logo": "/images/logos/grand-canyon.png",
-  "updated": "2026-12-19T00:54-07:00",
+  "updated": "2026-12-20T00:53-07:00",
   "games_played": 12,
   "players": [
     {
@@ -165,7 +165,7 @@
       "tpa": 41,
       "ftm": 52,
       "fta": 71,
-      "oreb": 8,
+      "oreb": 7,
       "dreb": 46,
       "ast": 35,
       "stl": 16,
@@ -273,7 +273,7 @@
       "oreb": 5,
       "dreb": 28,
       "ast": 51,
-      "stl": 11,
+      "stl": 12,
       "blk": 2,
       "to": 14,
       "pf": 17,
